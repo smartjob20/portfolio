@@ -1,0 +1,23 @@
+{
+  "name": "weblegend/kian-theme",
+  "description": "Kian WordPress theme - core architecture and bootstrap",
+  "type": "wordpress-theme",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Kian\\": "core/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "7.4"
+    },
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
